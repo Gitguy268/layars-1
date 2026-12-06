@@ -1,0 +1,22 @@
+{
+  "name": "Layars-1",
+  "base": "inclusionAI/Ming-Image-0.2-Design-Layer",
+  "revision": "8cee63bf56703672f8a3a3b0a92fb34b9424d1ec",
+  "code_revision": "041945f5c36d20cbf0fc6debc0a810a747e19644",
+  "steps": 240,
+  "objective": "Synthetic RGBA decoder reconstruction",
+  "test_examples": 32,
+  "baseline": {
+    "alpha_mae": 0.0041967229917645454,
+    "edge_mae": 0.03022867441177368,
+    "composite_mae": 0.003989872522652149
+  },
+  "candidate": {
+    "alpha_mae": 0.002308144234120846,
+    "edge_mae": 0.02620885707437992,
+    "composite_mae": 0.0026094282511621714
+  },
+  "improved": true,
+  "validation_score": 0.033654507249593735,
+  "baseline_validation_score": 0.041140020824968815
+}

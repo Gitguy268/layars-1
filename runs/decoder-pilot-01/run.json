@@ -1,0 +1,8 @@
+{
+  "name": "Layars-1",
+  "base": "inclusionAI/Ming-Image-0.2-Design-Layer",
+  "revision": "8cee63bf56703672f8a3a3b0a92fb34b9424d1ec",
+  "code_revision": "041945f5c36d20cbf0fc6debc0a810a747e19644",
+  "steps": 240,
+  "objective": "Synthetic RGBA decoder reconstruction"
+}
